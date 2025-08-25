@@ -1,0 +1,78 @@
+# macOS
+.DS_Store
+*.moved-aside
+
+# Xcode / iOS
+build/
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+xcuserdata/
+*.xccheckout
+*.hmap
+*.ipa
+*.xcuserstate
+DerivedData/
+**/.xcode.env.local
+
+# Android / IntelliJ
+build/
+.idea/
+.gradle/
+local.properties
+*.iml
+*.hprof
+.cxx/
+*.keystore
+!debug.keystore
+/android/app/build/
+/android/build/
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# Yarn
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
+
+# Metro (React Native packager)
+.metro-health-check*
+
+# Expo (if used)
+.expo/
+.expo-shared/
+
+# Fastlane (iOS/Android automation)
+**/fastlane/report.xml
+**/fastlane/Preview.html
+**/fastlane/screenshots
+**/fastlane/test_output
+
+# Bundled JavaScript
+*.jsbundle
+
+# Ruby / CocoaPods
+**/Pods/
+vendor/bundle/
+
+# Testing / Coverage
+coverage/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
